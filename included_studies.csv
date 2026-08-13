@@ -1,0 +1,84 @@
+year,title,themes,venue,url_or_doi
+2026,A Mercurial-Based Secure Authentication and Reputation Framework for the Multi-Context Metaverse,ID/RP,IEEE Transactions on Dependable and Secure Computing,10.1109/TDSC.2026.3667573
+2026,"A Unified Blockchain–VR Trust Architecture for Real-Time, Secure, and Fully Auditable Metaverse Environments",BC,2026 1st International Conference on Emerging Technologies and Engineering Systems (ICETES),10.1109/ICETES68504.2026.11518829
+2026,Assessing Consumer Trust in Blockchain-Enabled Metaverse Transactions: A Quantitative Analysis,BC/ID/BH,,
+2026,Blockchain-Based Authentication in 6G Metaverse Using Hyperledger Indy for Self-Sovereign Identity (SSI),BC/ID,,
+2026,Blockchain-Enabled AI System for Fake News Detection and Trustworthy Verification,BC/AI,2026 5th International Conference on Innovative Practices in Technology and Management (ICIPTM),10.1109/ICIPTM69057.2026.11465312
+2026,CHAT: Cross-Metaverse Heterogeneous Domain Authentication with Traceability,ID,,
+2026,ESAChain: A Blockchain-Based Efficient Service Authentication Framework for Secure Metaverse Service Interactions,BC/ID,,
+2026,Enhancing user authentication and security in metaverse: a review of innovative techniques and the role of zero-trust models,ZT/ID/SR,Frontiers in Virtual Reality,10.3389/frvir.2026.1753188
+2026,Exploring user trust in non-fungible tokens: A structural equation modelling perspective,BC/BH,,
+2026,Integrating Sanskrit Epistemology With xAI for Trustworthy Metaverse Systems,AI,,
+2026,Looking at and feeling the Metaverse: How spatial priming influences trust in collaborative virtual environments through situated cognition,BH,,
+2026,Privacy-Preserving Avatar Authentication in the Metaverse via First-Image Commitments,ID,IEEE Internet of Things Journal,10.1109/JIOT.2025.3642121
+2026,Self-Sovereign Identity as a Governance Model for Digital Identity and Privacy in the Metaverse,ID,,
+2026,Trust and social presence in the Metaverse: A SEM analysis of collaborative learning in multi-user virtual environments,BH,,
+2026,Trust but Verify approach based on Blockchain Towards Secure and Privacy-Aware Metaverse,BC,2026 IEEE International Conference on Complex Systems and Intelligent Computing (ICCSIC),10.1109/ICCSIC69301.2026.11521174
+2026,"Trust, Identity, and Security in the Metaverse: A Survey of AI and Blockchain Perspectives",BC/ID/AI/SR,,
+2026,Trusted but not trustworthy: a conceptual analysis of AI agent risks in the metaverse and EU policy responses,AI,Frontiers in Virtual Reality,10.3389/frvir.2026.1813331
+2026,Zero-Trust for Immersive Systems and Spatial Computing,ZT,,
+2025,A Blockchain-Enabled Cold Start Aggregation Scheme for Federated Reinforcement Learning-Based Task Offloading in Zero Trust LEO Satellite Networks,ZT/BC,IEEE Journal on Selected Areas in Communications,10.1109/JSAC.2025.3560003
+2025,A Fuzzy AHP-based trust management mechanism for self-sovereign identity in the metaverse,ID,Applied Soft Computing,10.1016/j.asoc.2025.112994
+2025,A Review on Blockchain-Based Trust and Reputation Schemes in Metaverse Environments,BC/RP/SR,Cryptography 9(4):74,10.3390/cryptography9040074
+2025,A Systematic Literature Review on Fundamental Technologies and Security Challenges in the Metaverse Platforms,SR,arXiv,arXiv:2510.09621
+2025,A design science framework for measuring trust and security in the metaverse space: A holistic approach to digital trustworthiness,OT,,
+2025,Adoption of NFT transaction in metaverse platform: a trust transfer approach to leverage trust among users,BC/BH,,
+2025,Avatar-centric gait authentication framework for secure metaverse,ID,,
+2025,"Blockchain empowered metaverse: Enhancing user engagement through trust, collaboration, authenticity, and governance",BC/BH,,
+2025,Blockchain-based decentralized Identity and Access Management for Interoperable Metaverse Ecosystems: A Compliance-Oriented Governance Framework,BC/ID,"2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity",10.1109/iSSSC66652.2025.11388850
+2025,Building Trust in the Metaverse: A Blockchain Approach for Social Networks,BC,2025 International Conference on Smart & Sustainable Technology (INCSST),10.1109/INCSST64791.2025.11210256
+2025,Continuous authentication for secure and seamless user-avatar integration in multidevice metaverses,ID,,
+2025,Deep Reinforcement Learning Based Trustworthy Computation Offloading for Digital Twins Empowered Interactive Metaverse,OT,2025 IEEE Wireless Communications and Networking Conference (WCNC),10.1109/WCNC61545.2025.10978691
+2025,Embodied Presence: Realistic Avatars and Trust Verification in Metaverse Environments,BH,,
+2025,"Ethical trust in virtual tourism: a triadic framework integrating technology acceptance, flow and value co-creation",BH,,
+2025,Exploring People’s Trust towards AI with Human Motions in a Virtual Evacuation Study,AI/BH,,
+2025,Exploring Trust Factors in Virtual Finance: The Role of Human-Computer Interaction in Shaping User Intentions,BH,,
+2025,Innovative Integration of GBA and Hybrid TESLA for Securing IoT Authentication in 5G and 6G Networks,ID,IEEE Access,10.1109/ACCESS.2025.3620017
+2025,Metaverse security and privacy research: A systematic review,SR,Computers & Security,https://www.sciencedirect.com/science/article/pii/S0167404825002913
+2025,QSTMF: Quantum-secured trust management framework for VANETs in Web 3.0 and Metaverse,BC,,
+2025,Relationship between Posture of Avatar and Perceived Trust,BH,,
+2025,"Securing the Metaverse and Medical MeTAI: Threat Taxonomy, Adversary Models, Risk Quantification, and a Data-Driven Defense Architecture",OT,2025 3rd International Conference on Intelligent Metaverse Technologies & Applications (iMETA),10.1109/iMETA66706.2025.11306865
+2025,Securing the metaverse: Machine learning-based perspectives on risk trust and governance,OT,ScienceDirect (verify journal),https://www.sciencedirect.com/science/article/pii/S2667096825000382
+2025,TDID: A Three-Factor Decentralized Identity Authentication Scheme in Metaverse,ID,2025 IEEE 31th International Conference on Parallel and Distributed Systems (ICPADS),10.1109/ICPADS67057.2025.11323050
+2025,User-Centered Trustworthy AI Metrics in the Metaverse,AI,,
+2025,VMGuard: Reputation-Based Incentive Mechanism for Poisoning Attack Detection in Vehicular Metaverse,RP,IEEE Transactions on Vehicular Technology,10.1109/TVT.2025.3543650
+2024,A reputation-aided lightweight consensus service framework for multi-chain metaverse,BC/RP,,
+2024,A seamless authentication for intra and inter metaverse platforms using blockchain,BC/ID,Computer Networks,https://www.sciencedirect.com/science/article/abs/pii/S1389128624002925
+2024,An Anti-disguise Authentication System Using the First Impression of Avatar in Metaverse,ID,arXiv,arXiv:2409.10850
+2024,Does human-AI trust affect human-AI interaction in the metaverse? Insight from a pilot study,AI,,
+2024,Enhancing Trust and Security in the Vehicular Metaverse: A Reputation-Based Mechanism for Participants with Moral Hazard,RP,2024 IEEE Wireless Communications and Networking Conference (WCNC),10.1109/WCNC57260.2024.10570933
+2024,Establishing Trust and Security in Decentralized Metaverse: A Web 3.0 Approach,BC,ACM TOMM,10.1145/3696454
+2024,Framing Metaverse Identity: A Multidimensional Framework for Governing Digital Selves,ID,arXiv,arXiv:2406.08029
+2024,MetaGuard: A Zero-Trust-Based Access Control for Metaverse,ZT,2024 2nd International Conference on Intelligent Metaverse Technologies & Applications (iMETA),10.1109/iMETA62882.2024.10807921
+2024,Quantum deep learning on driven trust-based routing framework for IoT in the metaverse context,OT,,
+2024,Reputation Management for Consensus Mechanism in Vehicular Edge Metaverse,BC/RP,IEEE Journal on Selected Areas in Communications,10.1109/JSAC.2023.3345382
+2024,Trust and Trustworthiness while Exchanging Virtual Items in Shared Augmented Reality,BH,,
+2024,Trust framework for self-sovereign identity in metaverse healthcare applications,ID,,
+2024,Trust in human and virtual live streamers: The role of integrity and social presence,BH,,
+2024,Trust-Free Blockchain Framework for AI-Generated Content Trading and Management in Metaverse,BC,IEEE Access,10.1109/ACCESS.2024.3376509
+2024,ZETA: ZEro-Trust Attack Framework with Split Learning for Autonomous Vehicles in 6G Networks,ZT,2024 IEEE Wireless Communications and Networking Conference (WCNC),10.1109/WCNC57260.2024.10571158
+2023,A review of the factors influencing users' perception of metaverse security and trust,BH/SR,,
+2023,Blockchain-Based Trust Management for Virtual Entities in the Metaverse: A Model for Avatar and Virtual Organization Interactions,BC,IEEE Access,10.1109/ACCESS.2023.3337806
+2023,Blockchain’s Role in Metaverse Trust and Transactions,BC,"2023 IEEE International Conference on Metaverse Computing, Networking and Applications (MetaCom)",10.1109/MetaCom57706.2023.00148
+2023,Delving Into the Security & Privacy of the Metaverse Matrix,OT,"2023 Tenth International Conference on Social Networks Analysis, Management and Security (SNAMS)",10.1109/SNAMS60348.2023.10375463
+2023,"Digital identity, privacy security, and their legal safeguards in the Metaverse",ID,,
+2023,Do We Trust Embodied Agents who Look Like us?,BH,2023 International Conference on Intelligent Metaverse Technologies & Applications (iMETA),10.1109/iMETA59369.2023.10294444
+2023,Inducing Trust in Blockchain-enabled IoT Marketplaces Through Reputation and Dispute Resolution,BC/RP,"2023 IEEE International Conference on Metaverse Computing, Networking and Applications (MetaCom)",10.1109/MetaCom57706.2023.00076
+2023,Non-fungible token (nft) platform for digital twin trust management and data acquisition,BC,,
+2023,On the Feasibility of Zero-Trust Architecture in Assuring Security in Metaverse,ZT,IEEE (verify venue),https://ieeexplore.ieee.org/document/10294740
+2023,RIM: Reputation-Based Incentives for Optimizing Service Pricing in Metaverse,RP,2023 IEEE Future Networks World Forum (FNWF),10.1109/FNWF58287.2023.10520345
+2023,Secure and Privacy-Preserving Authentication Scheme Using Decentralized Identifier in Metaverse Environment,ID,Electronics 12(19):4073,10.3390/electronics12194073
+2023,Secure and Privacy-Preserving Trust Management System for Trustworthy Communications in Intelligent Transportation Systems,OT,IEEE Access,10.1109/ACCESS.2023.3290911
+2023,"Security, privacy and trust for the metaverse of things",OT,,
+2023,TMETA: Trust Management for the Cold Start of IoT Services With Digital-Twin-Aided Blockchain,BC,IEEE Internet of Things Journal,10.1109/JIOT.2023.3285108
+2023,Toward trustworthy metaverse: Advancements and challenges,OT,,
+2023,Towards Zero-trust Security for the Metaverse,ZT,arXiv,arXiv:2302.08885
+2023,Trustworthy semantic communications for the metaverse relying on federated learning,OT,,
+2023,Zero-Trust UAV-enabled and DT-supported 6G Networks,ZT,GLOBECOM 2023 - 2023 IEEE Global Communications Conference,10.1109/GLOBECOM54140.2023.10437186
+2022,A Blockchain-based Authentication and Access Control for Smart Devices in SDN-enabled Networks for Metaverse,BC/ID,2022 9th NAFOSTED Conference on Information and Computer Science (NICS),10.1109/NICS56915.2022.10013416
+2022,A Smart Card based Approach for Privacy Preservation Authentication of Non-Fungible Token using Non-Interactive Zero Knowledge Proof,BC/ID,"2022 IEEE Smartworld, Ubiquitous Intelligence & Computing, Scalable Computing & Communications, Digital Twin, Privacy Computing, Metaverse, Autonomous & Trusted Vehicles (SmartWorld/UIC/ScalCom/DigitalTwin/PriComp/Meta)",10.1109/SmartWorld-UIC-ATC-ScalCom-DigitalTwin-PriComp-Metaverse56740.2022.00339
+2014,E-education 2.0: Students' digital identity and online learning activities,ID,"2014 37th International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO)",10.1109/MIPRO.2014.6859666
+2014,Trust prediction using Z-numbers and Artificial Neural Networks,OT,2014 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE),10.1109/FUZZ-IEEE.2014.6891602
+2009,A Combined Reputation Model for Distributed System,RP,2009 First International Conference on Information Science and Engineering,10.1109/ICISE.2009.12
+2009,Research on Disputes About the Reputation Right in Networks,RP,2009 International Conference on E-Business and Information System Security,10.1109/EBISS.2009.5138045
+2008,3. Trusting the consumer avatar: an examination of trust and risk factors in electronic and virtual retailing,BH,,
