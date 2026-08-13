@@ -1,0 +1,5 @@
+# Git bundle artifacts (self-contained history exports; not part of the tree)
+*.bundle
+
+# IDE
+.idea/
