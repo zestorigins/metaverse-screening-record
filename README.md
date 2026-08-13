@@ -1,2 +1,23 @@
-# metaverse-screening-record
-Screening record for a PRISMA 2020 systematic review of trust models for the Metaverse (2002–June 2026). Contains per-record screening decisions, exclusion reasons, and theme labels for 496 records identified in the July 2026 search update. Supplementary material for a paper under double-blind review at IEEE TPS 2026.
+# Screening Record — Metaverse Trust Models Systematic Review
+
+Supplementary material for a paper under double-blind review.
+
+## Contents
+- `screening_record.csv` — 496 records from the July 2026 search update
+
+## Columns
+- `id` — record number
+- `title`, `year`, `venue`, `source_db`, `url_or_doi` — bibliographic metadata
+- `stage` — identified / duplicate
+- `ta_decision` — title/abstract screening (include / exclude)
+- `ft_decision` — eligibility assessment (include / exclude / n/a)
+- `exclusion_reason` — (a) no trust dimension; (c) out of scope
+  (not virtual environments); non-archival; outside review window
+- `notes` — screening annotations
+
+## Theme labels (Appendix B of the paper)
+ZT = zero trust · BC = blockchain/Web3 · ID = identity/authentication ·
+RP = reputation · AI = AI agents/generative AI · BH = behavioral ·
+SR = survey/review · OT = other
+
+Search protocol, queries, and PRISMA counts are in the paper (Sec. II, Appendix A).
